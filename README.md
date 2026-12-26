@@ -20,6 +20,8 @@
           This project provides developers with powerful and easy-to-use functions
           that can be easily integrated into any JavaScript code.  
 
+[Make a one-time donation on Boosty](https://boosty.to/js2me/donate)
+
 ## [Read the docs →](https://js2me.github.io/yummies/)   
 
 ## Migration from 5.x to 6.x   
